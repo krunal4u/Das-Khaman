@@ -1,0 +1,20 @@
+/* ===== Intro loader: ported from the original static site (dark red room, khaman bowl frames n1..n8, LOADING N%, panel slides up). transform/opacity only ===== */
+.intro { position: fixed; inset: 0; z-index: 2000; overflow: hidden; background: radial-gradient(70% 70% at 50% 42%, #9b1a2e, #4a0912); transform: translate3d(0, 0, 0); }
+.intro.out { animation: introLift .9s cubic-bezier(.76, 0, .24, 1) forwards; box-shadow: 0 30px 60px rgba(0, 0, 0, .35); pointer-events: none; }
+@keyframes introLift { to { transform: translate3d(0, -100%, 0); } }
+.lb-txt { position: absolute; top: 2.2rem; left: 0; right: 0; z-index: 6; display: flex; justify-content: center; align-items: baseline; gap: .6rem; margin: 0; text-align: center; color: #fff8ea; font: 700 1.2rem/1.67 var(--font-d); letter-spacing: .2em; text-transform: uppercase; }
+.lb-txt b { min-width: 3.2ch; text-align: left; font-variant-numeric: tabular-nums; color: #ffd96b; }
+.lg-glow { position: absolute; left: 50%; bottom: 4%; width: min(980px, 120vw); aspect-ratio: 1; margin-left: calc(min(980px, 120vw) / -2); border-radius: 50%; background: radial-gradient(closest-side, rgba(255, 196, 64, .34), rgba(255, 140, 40, .1) 55%, transparent 72%); opacity: .7; pointer-events: none; will-change: transform, opacity; }
+.lg-stage { position: absolute; left: 0; right: 0; bottom: 4vh; margin: 0 auto; width: min(520px, 78vw); aspect-ratio: 737 / 781; transform-origin: 50% 100%; will-change: transform, opacity;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 16%); mask-image: linear-gradient(to bottom, transparent 0, #000 16%); }
+.lg-stage::before { content: ""; position: absolute; left: 14%; right: 14%; bottom: 2%; height: 9%; border-radius: 50%; background: radial-gradient(closest-side, rgba(0, 0, 0, .45), transparent); z-index: 0; }
+.lg-f { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; display: block; opacity: 0; backface-visibility: hidden; will-change: opacity;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0, transparent 8%, #000 26%); mask-image: linear-gradient(to bottom, transparent 0, transparent 8%, #000 26%); }
+.lg-f:nth-child(n+7) { -webkit-mask-image: none; mask-image: none; }
+.lg-f:last-of-type { opacity: 1; } /* no-WAAPI fallback: show the finished bowl */
+.lg-f:first-child { opacity: 1; }
+@media (max-width: 700px) { .lg-stage { width: 92vw; bottom: 8vh; } }
+.intro-skip { position: fixed; right: var(--s4); bottom: var(--s4); z-index: 7; --md-outlined-button-container-height: 44px; --md-outlined-button-outline-color: rgba(255, 248, 234, .7); --md-outlined-button-label-text-color: #fff8ea; --md-outlined-button-hover-label-text-color: #fff; --md-outlined-button-focus-label-text-color: #fff; --md-outlined-button-pressed-label-text-color: #fff; }
+.intro.out .intro-skip { display: none; }
+html.intro-on { background-color: #4a0912; } /* the scrollbar gutter must not show cream beside the red room */
+@media (prefers-reduced-motion: reduce) { .intro { display: none; } }

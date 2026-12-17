@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Illustration of a steaming pot and a plate of khaman">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff1c2"/><stop offset="1" stop-color="#fbd56a"/></linearGradient>
+<linearGradient id="pot" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#d9772b"/><stop offset="1" stop-color="#a9521b"/></linearGradient>
+<linearGradient id="kh" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe98a"/><stop offset="1" stop-color="#f1ac17"/></linearGradient>
+</defs>
+<rect width="400" height="300" fill="url(#bg)"/>
+<circle cx="330" cy="60" r="70" fill="#fff" opacity=".35"/><circle cx="50" cy="260" r="60" fill="#c8102e" opacity=".12"/>
+<g fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round" opacity=".9">
+<path d="M135 92c-14-16 14-26 0-46"/><path d="M175 92c-14-16 14-26 0-46"/><path d="M215 92c-14-16 14-26 0-46"/></g>
+<ellipse cx="175" cy="104" rx="92" ry="12" fill="#8c4214"/>
+<path d="M92 104h166l-9 80a22 22 0 0 1-22 20H123a22 22 0 0 1-22-20z" fill="url(#pot)"/>
+<rect x="82" y="96" width="186" height="14" rx="7" fill="#c26422"/>
+<rect x="60" y="118" width="22" height="12" rx="6" fill="#8c4214"/><rect x="268" y="118" width="22" height="12" rx="6" fill="#8c4214"/>
+<path d="M118 130c0 30 4 56 10 66" stroke="#fff" stroke-width="5" stroke-linecap="round" fill="none" opacity=".25"/>
+<ellipse cx="290" cy="238" rx="88" ry="20" fill="#fff"/><ellipse cx="290" cy="234" rx="76" ry="14" fill="#fff6dd" stroke="#c8102e" stroke-width="3"/>
+<g stroke="none">
+<rect x="238" y="198" width="40" height="34" rx="7" fill="url(#kh)"/><rect x="282" y="194" width="40" height="38" rx="7" fill="url(#kh)"/><rect x="258" y="170" width="40" height="34" rx="7" fill="url(#kh)"/>
+<g fill="#2a1a14"><circle cx="250" cy="208" r="2.4"/><circle cx="264" cy="216" r="2.4"/><circle cx="294" cy="204" r="2.4"/><circle cx="308" cy="214" r="2.4"/><circle cx="270" cy="182" r="2.4"/><circle cx="286" cy="190" r="2.4"/></g>
+<path d="M300 172c8-8 18-6 20 2-8 6-16 6-20-2z" fill="#2e8b3c"/></g>
+</svg>

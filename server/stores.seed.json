@@ -1,0 +1,486 @@
+{
+ "stores": [
+  {
+   "id": "gol-limda",
+   "name": "Gol Limda",
+   "area": "Danapith",
+   "address": "Navovas, Opp. Municipal Corporation, Danapith, Ahmedabad - 380001",
+   "phone": "9428046105",
+   "city": "Ahmedabad",
+   "dir": "https://www.google.com/maps/dir/?api=1&destination=Das%20Khaman%20Gol%20Limda%2C%20Navovas%2C%20Opp.%20Municipal%20Corporation%2C%20Danapith%2C%20Ahmedabad%20-%20380001"
+  },
+  {
+   "id": "navrangpura",
+   "name": "Navrangpura",
+   "area": "Stadium Cross Road",
+   "address": "Shop No. 2, Trade Centre, Stadium Cross Road, Navrangpura, Ahmedabad - 380009",
+   "phone": "8866079988",
+   "city": "Ahmedabad",
+   "dir": "https://www.google.com/maps/dir/?api=1&destination=Das%20Khaman%20Navrangpura%2C%20Shop%20No.%202%2C%20Trade%20Centre%2C%20Stadium%20Cross%20Road%2C%20Navrangpura%2C%20Ahmedabad%20-%20380009",
+   "hours": [
+    "08:30",
+    "21:00"
+   ]
+  },
+  {
+   "id": "nehrunagar",
+   "name": "Nehrunagar",
+   "area": "Ambawadi",
+   "address": "1, Shalibhadra Complex, Opp. Derasar Road, Nr. Nehru Nagar Circle, Patel Colony, Ambawadi, Ahmedabad - 380015",
+   "phone": "8866079900",
+   "city": "Ahmedabad",
+   "dir": "https://www.google.com/maps/dir/?api=1&destination=Das%20Khaman%20Nehrunagar%2C%201%2C%20Shalibhadra%20Complex%2C%20Opp.%20Derasar%20Road%2C%20Nr.%20Nehru%20Nagar%20Circle%2C%20Patel%20Colony%2C%20Ambawadi%2C%20Ahmedabad%20-%20380015",
+   "hours": [
+    "09:00",
+    "20:00"
+   ]
+  },
+  {
+   "id": "chandkheda",
+   "name": "Chandkheda",
+   "area": "Nigam Nagar",
+   "address": "Shop No 37, Sarjan Bungalows 2, Near State Bank of India, Full Stop Society, Nigam Nagar, Chandkheda, Ahmedabad - 382424",
+   "phone": "8866041100",
+   "city": "Ahmedabad",
+   "dir": "https://www.google.com/maps/dir/?api=1&destination=Das%20Khaman%20Chandkheda%2C%20Shop%20No%2037%2C%20Sarjan%20Bungalows%202%2C%20Near%20State%20Bank%20of%20India%2C%20Full%20Stop%20Society%2C%20Nigam%20Nagar%2C%20Chandkheda%2C%20Ahmedabad%20-%20382424",
+   "hours": [
+    "07:45",
+    "20:30",
+    {
+     "4": "21:30"
+    }
+   ]
+  },
+  {
+   "id": "south-bopal",
+   "name": "South Bopal",
+   "area": "Bopal",
+   "address": "Praharsh Highland, 001, Safal Parisar Rd, Beside Bhagwat Bungalow, Nr. Marigold Circle, South Bopal, Ahmedabad - 380058",
+   "phone": "8866099939",
+   "city": "Ahmedabad",
+   "dir": "https://www.google.com/maps/dir/?api=1&destination=Das%20Khaman%20South%20Bopal%2C%20Praharsh%20Highland%2C%20001%2C%20Safal%20Parisar%20Rd%2C%20Beside%20Bhagwat%20Bungalow%2C%20Nr.%20Marigold%20Circle%2C%20South%20Bopal%2C%20Ahmedabad%20-%20380058"
+  },
+  {
+   "id": "paldi",
+   "name": "Paldi",
+   "area": "Mahalaxmi Cross Road",
+   "address": "GF-1 & 2, Mahaveer Tower, Opp. HP Petrol Pump, Nr. Mahalaxmi Cross Road, Paldi, Ahmedabad - 380007",
+   "phone": "7623099994",
+   "city": "Ahmedabad",
+   "dir": "https://www.google.com/maps/dir/?api=1&destination=Das%20Khaman%20Paldi%2C%20GF-1%20%26%202%2C%20Mahaveer%20Tower%2C%20Opp.%20HP%20Petrol%20Pump%2C%20Nr.%20Mahalaxmi%20Cross%20Road%2C%20Paldi%2C%20Ahmedabad%20-%20380007",
+   "hours": [
+    "09:00",
+    "21:00"
+   ]
+  },
+  {
+   "id": "prahladnagar",
+   "name": "Prahladnagar",
+   "area": "100 Feet Road",
+   "address": "Shop No 18, Camps Corner, Near Paras Bungalows, 100 Feet Rd, Prahlad Nagar, Ahmedabad - 380015",
+   "phone": "7623099993",
+   "city": "Ahmedabad",
+   "dir": "https://www.google.com/maps/dir/?api=1&destination=Das%20Khaman%20Prahladnagar%2C%20Shop%20No%2018%2C%20Camps%20Corner%2C%20Near%20Paras%20Bungalows%2C%20100%20Feet%20Rd%2C%20Prahlad%20Nagar%2C%20Ahmedabad%20-%20380015"
+  },
+  {
+   "id": "nikol",
+   "name": "Nikol",
+   "area": "Nikol-Naroda Road",
+   "address": "Shop No 18, Nr. Uma School, Opp. Mysore House, Nilkanth Tenament, Nikol-Naroda Rd, Varniraj Society, Nikol, Ahmedabad - 380038",
+   "phone": "7623033332",
+   "city": "Ahmedabad",
+   "dir": "https://www.google.com/maps/dir/?api=1&destination=Das%20Khaman%20Nikol%2C%20Shop%20No%2018%2C%20Nr.%20Uma%20School%2C%20Opp.%20Mysore%20House%2C%20Nilkanth%20Tenament%2C%20Nikol-Naroda%20Rd%2C%20Varniraj%20Society%2C%20Nikol%2C%20Ahmedabad%20-%20380038"
+  },
+  {
+   "id": "shahibaug",
+   "name": "Shahibaug",
+   "area": "Arihant Nagar",
+   "address": "Opp. Rajasthan Hospital, Dhabharnagar Society, Arihant Nagar, Shahibaug, Ahmedabad - 380016",
+   "phone": "7623033334",
+   "city": "Ahmedabad",
+   "dir": "https://www.google.com/maps/dir/?api=1&destination=Das%20Khaman%20Shahibaug%2C%20Opp.%20Rajasthan%20Hospital%2C%20Dhabharnagar%20Society%2C%20Arihant%20Nagar%2C%20Shahibaug%2C%20Ahmedabad%20-%20380016"
+  },
+  {
+   "id": "sola",
+   "name": "Sola",
+   "area": "Chanakyapuri",
+   "address": "Vishwas City 1, Chanakyapuri, Ahmedabad - 380081",
+   "phone": "9067498393",
+   "city": "Ahmedabad",
+   "dir": "https://www.google.com/maps/dir/?api=1&destination=Das%20Khaman%20Sola%2C%20Vishwas%20City%201%2C%20Chanakyapuri%2C%20Ahmedabad%20-%20380081",
+   "hours": [
+    "08:00",
+    "20:30"
+   ]
+  },
+  {
+   "id": "gota",
+   "name": "Gota",
+   "area": "Gota-Jagatpur Road",
+   "address": "GF-19, Western Prime, Lane, Gota-Jagatpur Rd, Nr. Jaguar Showroom, Gota, Ahmedabad - 382481",
+   "phone": "9978681922",
+   "city": "Ahmedabad",
+   "dir": "https://www.google.com/maps/dir/?api=1&destination=Das%20Khaman%20Gota%2C%20GF-19%2C%20Western%20Prime%2C%20Lane%2C%20Gota-Jagatpur%20Rd%2C%20Nr.%20Jaguar%20Showroom%2C%20Gota%2C%20Ahmedabad%20-%20382481",
+   "hours": [
+    "08:00",
+    "20:30"
+   ]
+  },
+  {
+   "id": "gandhinagar",
+   "name": "Gandhinagar (Kudasan)",
+   "area": "Kudasan",
+   "address": "Block A-2, Vrundavan Trade Center, Gandhinagar-Kudasan Rd, Kudasan, Gandhinagar - 382421",
+   "phone": "9978681922",
+   "city": "Gandhinagar",
+   "dir": "https://www.google.com/maps/dir/?api=1&destination=Das%20Khaman%20Gandhinagar%20(Kudasan)%2C%20Block%20A-2%2C%20Vrundavan%20Trade%20Center%2C%20Gandhinagar-Kudasan%20Rd%2C%20Kudasan%2C%20Gandhinagar%20-%20382421"
+  },
+  {
+   "id": "bhuyangdev",
+   "name": "Bhuyangdev",
+   "area": "Memnagar",
+   "address": "1, Noble Trade Center, Near Bhuyangdev Cross Rd, Opp. B.D. Rao Brahmbhatt Hall, Bhuyangdev Society, Memnagar, Ahmedabad - 380052",
+   "phone": "7202053235",
+   "city": "Ahmedabad",
+   "dir": "https://www.google.com/maps/dir/?api=1&destination=Das%20Khaman%20Bhuyangdev%2C%201%2C%20Noble%20Trade%20Center%2C%20Near%20Bhuyangdev%20Cross%20Rd%2C%20Opp.%20B.D.%20Rao%20Brahmbhatt%20Hall%2C%20Bhuyangdev%20Society%2C%20Memnagar%2C%20Ahmedabad%20-%20380052"
+  }
+ ],
+ "zom": {
+  "navrangpura": {
+   "resId": 110105,
+   "rating": "4.3",
+   "votes": "12.7K",
+   "delRating": "4.5",
+   "delVotes": "12.3K",
+   "cost": "₹250 for one",
+   "cuisines": [
+    "Gujarati",
+    "Street Food"
+   ],
+   "hours": [
+    {
+     "timing": "8:30am – 9pm",
+     "days": "Mon-Sun"
+    }
+   ],
+   "hoursText": "8:30am – 9pm (Today)",
+   "lat": 23.039568,
+   "lng": 72.564467,
+   "phone": [
+    "+917965416472",
+    "+918866079988"
+   ],
+   "address": "2, Trade Centre, Stadium Road, Navrangpura, Ahmedabad",
+   "tags": [
+    "Breakfast",
+    "Dinner",
+    "Lunch",
+    "Home delivery",
+    "Takeaway available",
+    "Vegetarian only",
+    "Vegetarian friendly",
+    "Free parking",
+    "Indoor seating"
+   ],
+   "zurl": "https://www.zomato.com/ahmedabad/das-khaman-navrangpura",
+   "img": "assets/img/stores/navrangpura.webp"
+  },
+  "nehrunagar": {
+   "resId": 113099,
+   "rating": "4.4",
+   "votes": "8,813",
+   "delRating": "4.6",
+   "delVotes": "8,550",
+   "cost": "₹250 for one",
+   "cuisines": [
+    "Gujarati",
+    "Street Food"
+   ],
+   "hours": [
+    {
+     "timing": "9am – 8pm",
+     "days": "Mon-Sun"
+    }
+   ],
+   "hoursText": "9am – 8pm (Today)",
+   "lat": 23.02127,
+   "lng": 72.543429,
+   "phone": [
+    "+918866079900"
+   ],
+   "address": "Shalibhadra Complex, Opposite Jain Derasar, Ambavadi, Ahmedabad",
+   "tags": [
+    "Lunch",
+    "Dinner",
+    "Breakfast",
+    "Home delivery",
+    "Takeaway available",
+    "Wheelchair accessible",
+    "Vegetarian only",
+    "Less noisy",
+    "Parking available",
+    "Stags allowed",
+    "Step-free entry",
+    "Family friendly",
+    "Pet friendly",
+    "Free parking",
+    "Kid friendly",
+    "Vegetarian friendly"
+   ],
+   "zurl": "https://www.zomato.com/ahmedabad/das-khaman-ambavadi",
+   "img": "assets/img/stores/nehrunagar.webp"
+  },
+  "paldi": {
+   "resId": 18775832,
+   "rating": "4.0",
+   "votes": "5,734",
+   "delRating": "4.4",
+   "delVotes": "5,730",
+   "cost": "₹250 for one",
+   "cuisines": [
+    "Gujarati",
+    "Street Food"
+   ],
+   "hours": [
+    {
+     "timing": "9am – 9pm",
+     "days": "Mon-Sun"
+    }
+   ],
+   "hoursText": "9am – 9pm (Today)",
+   "lat": 23.012352,
+   "lng": 72.563328,
+   "phone": [
+    "+917623099994"
+   ],
+   "address": "1 & 2, Ground Floor, Mahavir Tower, Opposite HP Petrol Pump, Paldi, Ahmedabad",
+   "tags": [
+    "Lunch",
+    "Breakfast",
+    "Dinner",
+    "Home delivery",
+    "Takeaway available",
+    "Vegetarian only",
+    "Vegetarian friendly"
+   ],
+   "zurl": "https://www.zomato.com/ahmedabad/das-khaman-paldi",
+   "img": "assets/img/stores/paldi.webp"
+  },
+  "astodia": {
+   "resId": 20979120,
+   "rating": "",
+   "votes": "",
+   "delRating": "",
+   "delVotes": "0",
+   "cost": "₹100 for one",
+   "cuisines": [
+    "Gujarati",
+    "Street Food"
+   ],
+   "hours": [
+    {
+     "timing": "8am – 7:30pm",
+     "days": "Mon-Sun"
+    }
+   ],
+   "hoursText": "8am – 7:30pm (Today)",
+   "lat": 23.020308,
+   "lng": 72.586231,
+   "phone": [
+    "+917623099993"
+   ],
+   "address": "Shop 633, Vishwas City 1, Danapith Road, Astodia, Ahmedabad.",
+   "tags": [
+    "Lunch",
+    "Breakfast",
+    "Takeaway available",
+    "Vegetarian only",
+    "Indoor seating"
+   ],
+   "zurl": "https://www.zomato.com/ahmedabad/das-khaman-1-astodia",
+   "img": "assets/img/stores/astodia.webp"
+  },
+  "gota": {
+   "resId": 19671842,
+   "rating": "3.9",
+   "votes": "2,736",
+   "delRating": "4.2",
+   "delVotes": "2,730",
+   "cost": "₹250 for one",
+   "cuisines": [
+    "Gujarati",
+    "Street Food"
+   ],
+   "hours": [
+    {
+     "timing": "8am – 8:30pm",
+     "days": "Mon-Sun"
+    }
+   ],
+   "hoursText": "8am – 8:30pm (Today)",
+   "lat": 23.101309,
+   "lng": 72.549348,
+   "phone": [
+    "+916358821922"
+   ],
+   "address": "1 C, Centre Point, Vandematram Road, Gota, Ahmedabad",
+   "tags": [
+    "Lunch",
+    "Breakfast",
+    "Dinner",
+    "Home delivery",
+    "Takeaway available",
+    "Vegetarian only",
+    "Vegetarian friendly"
+   ],
+   "zurl": "https://www.zomato.com/ahmedabad/das-khaman-gota",
+   "img": "assets/img/stores/gota.webp"
+  },
+  "mani-nagar": {
+   "resId": 112211,
+   "rating": "4.0",
+   "votes": "4,883",
+   "delRating": "4.0",
+   "delVotes": "4,880",
+   "cost": "₹250 for one",
+   "cuisines": [
+    "Gujarati",
+    "Street Food"
+   ],
+   "hours": [
+    {
+     "timing": "8am – 9pm",
+     "days": "Mon-Sun"
+    }
+   ],
+   "hoursText": "8am – 9pm (Today)",
+   "lat": 22.995123,
+   "lng": 72.603673,
+   "phone": [
+    "+919974151922"
+   ],
+   "address": "9, Shivani Avenue, Jawahar Chowk, Mani Nagar, Ahmedabad",
+   "tags": [
+    "Lunch",
+    "Breakfast",
+    "Dinner",
+    "Home delivery",
+    "Takeaway available",
+    "Vegetarian only",
+    "Vegetarian friendly"
+   ],
+   "zurl": "https://www.zomato.com/ahmedabad/das-khaman-mani-nagar",
+   "img": "assets/img/stores/mani-nagar.webp"
+  },
+  "sola": {
+   "resId": 20799676,
+   "rating": "4.1",
+   "votes": "599",
+   "delRating": "4.1",
+   "delVotes": "597",
+   "cost": "₹250 for one",
+   "cuisines": [
+    "Gujarati",
+    "Street Food"
+   ],
+   "hours": [
+    {
+     "timing": "8am – 8:30pm",
+     "days": "Mon-Sun"
+    }
+   ],
+   "hoursText": "8am – 8:30pm (Today)",
+   "lat": 23.079521,
+   "lng": 72.502389,
+   "phone": [
+    "+919898351922"
+   ],
+   "address": "Shop 9, Ground Floor, Sky Line, Science City Road, Sola, Ahmedabad",
+   "tags": [
+    "Lunch",
+    "Breakfast",
+    "Dinner",
+    "Home delivery",
+    "Takeaway available",
+    "Vegetarian only",
+    "Vegetarian friendly"
+   ],
+   "zurl": "https://www.zomato.com/ahmedabad/das-khaman-2-sola",
+   "img": "assets/img/stores/sola.webp"
+  },
+  "chandkheda": {
+   "resId": 19891224,
+   "rating": "4.4",
+   "votes": "3,310",
+   "delRating": "4.4",
+   "delVotes": "3,309",
+   "cost": "₹250 for one",
+   "cuisines": [
+    "Gujarati",
+    "Street Food"
+   ],
+   "hours": [
+    {
+     "timing": "7:45am – 8:30pm",
+     "days": "Mon-Wed, Fri-Sun"
+    },
+    {
+     "timing": "7:45am – 9:30pm",
+     "days": "Thu"
+    }
+   ],
+   "hoursText": "7:45am – 8:30pm (Today)",
+   "lat": 23.10926,
+   "lng": 72.588076,
+   "phone": [
+    "+918866041100"
+   ],
+   "address": "Shop 36 & 37, Ground Floor, New C G Road, Chandkheda, Ahmedabad",
+   "tags": [
+    "Home delivery",
+    "Takeaway available",
+    "Vegetarian only",
+    "Serves jain food",
+    "Vegetarian friendly"
+   ],
+   "zurl": "https://www.zomato.com/ahmedabad/das-khaman-chandkheda",
+   "img": "assets/img/stores/chandkheda.webp"
+  },
+  "thaltej": {
+   "resId": 20954567,
+   "rating": "4.0",
+   "votes": "473",
+   "delRating": "4.0",
+   "delVotes": "473",
+   "cost": "₹40 for one",
+   "cuisines": [
+    "Gujarati",
+    "Street Food"
+   ],
+   "hours": [
+    {
+     "timing": "8am – 8:30pm",
+     "days": "Mon-Sun"
+    }
+   ],
+   "hoursText": "8am – 8:30pm (Today)",
+   "lat": 23.056015,
+   "lng": 72.480461,
+   "phone": [
+    "+919898241922"
+   ],
+   "address": "Shop 5, Ground Floor, Avaneesh Heights, Near Shilaj Circle, Thaltej, Ahmedabad",
+   "tags": [
+    "Breakfast",
+    "Home delivery",
+    "Takeaway available",
+    "Vegetarian only",
+    "Indoor seating",
+    "Serves jain food",
+    "Vegetarian friendly"
+   ],
+   "zurl": "https://www.zomato.com/ahmedabad/das-khaman-1-thaltej",
+   "img": "assets/img/stores/thaltej.webp"
+  }
+ }
+}

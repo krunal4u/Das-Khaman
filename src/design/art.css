@@ -1,0 +1,21 @@
+/* Decorative Ahmedabad outline: low contrast, transform/opacity/stroke-dashoffset only, never intercepts pointer events */
+.amart { position: absolute; pointer-events: none; color: currentColor; user-select: none; }
+.amart-o { fill: currentColor; fill-opacity: .05; stroke: currentColor; stroke-width: 1.3; stroke-linejoin: round; stroke-dasharray: 1; stroke-dashoffset: 1; }
+.amart-r { fill: none; stroke: currentColor; stroke-width: 2.4; stroke-linecap: round; stroke-opacity: .6; stroke-dasharray: 1; stroke-dashoffset: 1; }
+.amart-rd { fill: none; stroke: currentColor; stroke-width: .9; stroke-opacity: .4; stroke-dasharray: 3 4; }
+.amart-p { fill: currentColor; opacity: .55; transform-box: fill-box; transform-origin: center; }
+.amart.run .amart-o { animation: amDraw 7s ease-out .2s forwards; }
+.amart.run .amart-r { animation: amDraw 6s ease-out 1s forwards; }
+.amart.run .amart-p { animation: amPulse 3.6s ease-in-out infinite; }
+.amart.run .amart-p.b { animation-delay: -1.8s; }
+@keyframes amDraw { to { stroke-dashoffset: 0; } }
+@keyframes amPulse { 0%, 100% { transform: scale(1); opacity: .6; } 50% { transform: scale(2); opacity: .15; } }
+.amart:not(.run) .amart-o, .amart:not(.run) .amart-r { stroke-dashoffset: 0; }
+@media (prefers-reduced-motion: reduce) { .amart .amart-o, .amart .amart-r { animation: none !important; stroke-dashoffset: 0; } .amart .amart-p { animation: none !important; } }
+/* placements */
+.has-amap { position: relative; isolation: isolate; overflow: clip; }
+.has-amap > .wrap, .has-amap > .wrap-in { position: relative; z-index: 1; }
+.amart.bg-r { right: -6%; top: 50%; height: 120%; width: auto; transform: translateY(-50%); color: var(--red); opacity: .09; z-index: 0; }
+.amart.bg-l { left: -4%; top: 50%; height: 130%; width: auto; transform: translateY(-50%); color: var(--red); opacity: .08; z-index: 0; }
+.amart.bg-dark { color: var(--gold); opacity: .12; }
+.amart.foot { right: 2%; top: 4%; height: 92%; width: auto; color: var(--gold); opacity: .1; z-index: 0; }
